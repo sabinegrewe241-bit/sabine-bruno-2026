@@ -728,6 +728,11 @@ html{scroll-behavior:smooth}
 .gift-signature:after{content:'';position:absolute;bottom:2px;left:8%;width:92%;height:9px;border-bottom:1.5px solid #9c764c;border-radius:50%;transform:rotate(-3deg)}
 @media(max-width:850px){.xmas-stage:after{background:linear-gradient(0deg,#081b28ee,#081b2866 63%,transparent)}.xmas-stage{align-items:flex-end}.xmas-copy{padding-top:120px}.xmas-replay{font-size:12px;right:10px;top:10px}}
 @media(prefers-reduced-motion:reduce){.xmas-dive{display:block;animation:none;opacity:1}.xmas-fireworks{display:none}.xmas-replay{display:none}}
+</style><style id="christmas-v8">
+.gift-author{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding-top:24px;margin-top:34px}
+.gift-dedication{font-family:var(--serif);font-size:clamp(20px,2.1vw,27px);font-style:italic;color:#6b5136;text-align:left}
+.gift-signature{align-self:flex-end;margin:9px 16px 8px 0;font-size:clamp(54px,7vw,92px);line-height:1.15;transform:rotate(-5deg);padding-right:18px}
+@media(max-width:600px){.gift-signature{margin-right:8px;font-size:62px}}
 </style></head>
 <body>
 
@@ -1059,10 +1064,10 @@ const V5={"de":{"hero":"Frohe Weihnachten!","location":"Grüße aus Marsa Alam",
 for(const k of Object.keys(V5)){const v=V5[k];Object.assign(XMAS[k],{hero:v.hero,kicker:v.kicker,greeting:v.greeting});XMAS[k].stops[0][2]=v.stop;DECEMBER[k].tail=v.tail;LABELS[k].decDesc=v.decDesc;V4[k].endText=v.endText;V4[k].newText=v.newText;COPY[k].places.push(v.place);}
 function renderV5(){const v=V5[lang];$('xmasLocation').textContent=v.location;$('placesDropTitle').textContent=v.dropTitle;$('placesDropCaption').textContent=v.dropCaption;}
 const V7={
-de:{dedication:"Eine Weihnachtsgeschichte für Sabine, Bruno und Freunde",replay:"Noch einmal ansehen"},
-en:{dedication:"A Christmas story for Sabine, Bruno and friends",replay:"Watch again"},
-es:{dedication:"Un cuento de Navidad para Sabine, Bruno y amigos",replay:"Ver otra vez"},
-no:{dedication:"En julefortelling for Sabine, Bruno og venner",replay:"Se igjen"}};
+de:{dedication:"Eine Weihnachtsgeschichte für Sabine und Bruno und Freunde",replay:"Noch einmal ansehen"},
+en:{dedication:"A Christmas story for Sabine and Bruno and friends",replay:"Watch again"},
+es:{dedication:"Un cuento de Navidad para Sabine y Bruno y amigos",replay:"Ver otra vez"},
+no:{dedication:"En julefortelling for Sabine og Bruno og venner",replay:"Se igjen"}};
 function renderV7(){$('xmasReplayText').textContent=V7[lang].replay;}
 $('xmasReplay').addEventListener('click',()=>{const els=document.querySelectorAll('.xmas-dive,.xmas-fireworks');els.forEach(e=>e.style.animation='none');void $('xmasReplay').offsetWidth;els.forEach(e=>e.style.removeProperty('animation'));});
 function photoSet(key){
