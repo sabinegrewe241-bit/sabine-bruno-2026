@@ -689,6 +689,24 @@ html{scroll-behavior:smooth}
 @keyframes v5-title{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:650px){.xmas-stage{min-height:740px;padding:27px 22px 45px}.xmas-stage h1{font-size:clamp(56px,13vw,88px);overflow-wrap:normal}.xmas-location{font-size:clamp(34px,9vw,54px)}.xmas-date{font-size:19px}.xmas-greeting{font-size:23px}.xmas-stage:after{background:linear-gradient(0deg,#081b28f7,#081b28aa 40%,#081b2833 80%)}.xmas-actions a{font-size:17px}.place-copy{font-size:18px}.xmas-photo-credit{font-size:9px}.xmas-dive{background-position:66% center}}
 @media(prefers-reduced-motion:reduce){.xmas-dive{display:none}.xmas-stage h1,.xmas-location,.xmas-photo{animation:none!important}}
+</style><style id="christmas-v6">
+/* Preserve the original turtle photograph. Hold it before a slow dissolve. */
+.xmas-stage{height:min(42.85vw,calc(100svh - 190px));min-height:0;max-height:740px;padding:clamp(20px,3.8vw,60px);box-sizing:border-box}
+.xmas-dive{animation:v6-turtle 14.5s linear both;background-size:cover;background-position:center 48%;transform:none}
+.xmas-stage:after{animation:v6-shade 14.5s linear both}
+.xmas-copy{animation:v6-greeting 14.5s linear both}
+.xmas-stage h1,.xmas-location,.xmas-greeting{animation:none}
+.xmas-stage h1{font-size:clamp(48px,min(7.5vw,14vh),118px);line-height:.95;margin:10px 0}
+.xmas-location{font-size:clamp(30px,min(4.7vw,8vh),69px);margin:10px 0 6px}
+.xmas-kicker{font-size:clamp(14px,1.4vw,21px)}
+.xmas-date{font-size:clamp(17px,1.7vw,25px);margin:7px 0}
+.xmas-greeting{font-size:clamp(19px,min(2.15vw,4vh),32px);max-width:950px;margin:9px 0 12px}
+.xmas-actions{margin-top:12px;gap:10px}.xmas-actions a{font-size:clamp(15px,1.2vw,19px);padding:11px 20px}
+@keyframes v6-turtle{0%,82.7586%{opacity:1}100%{opacity:0}}
+@keyframes v6-shade{0%,82.7586%{opacity:0}100%{opacity:1}}
+@keyframes v6-greeting{0%,82.7586%{opacity:0;visibility:hidden}82.8%{opacity:0;visibility:visible}100%{opacity:1;visibility:visible}}
+@media(max-width:850px){.xmas-stage{height:auto;min-height:580px;max-height:none;aspect-ratio:auto;padding:30px 22px 44px}.xmas-stage h1{font-size:clamp(48px,10vw,76px)}.xmas-location{font-size:clamp(28px,6.5vw,48px)}.xmas-greeting{font-size:21px}.xmas-dive{background-position:66% center}}
+@media(prefers-reduced-motion:reduce){.xmas-dive{display:none}.xmas-stage:after,.xmas-copy{animation:none!important;opacity:1;visibility:visible}}
 </style></head>
 <body>
 
