@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
-<title>Sabine &amp; Bruno · Quer durch Europa 2026</title>
+<title>Sabine &amp; Bruno · Weihnachten 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -580,6 +580,44 @@ filter:blur(10px);opacity:.78;transform:rotate(-1.4deg)}
   transform:none!important;
 }
 </style>
+<style id="christmas-v2">
+html{scroll-behavior:smooth}
+.xmas-stage{position:relative;overflow:hidden;isolation:isolate;min-height: min(760px,85svh);display:grid;align-items:center;border-radius:32px;margin:12px 0 42px;background:#102e3d;color:#fff4de;padding:clamp(28px,6vw,90px);box-sizing:border-box}
+.xmas-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.xmas-stage:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,28,40,.93),rgba(8,28,40,.7) 34%,rgba(8,28,40,.1) 85%)}
+.xmas-copy{max-width:760px;position:relative}
+.xmas-kicker{letter-spacing:.25em;font-size:12px;text-transform:uppercase;font-weight:700;color:#e7c68c}
+.xmas-stage h1{font-family:var(--serif);font-size:clamp(48px,7vw,104px);line-height:.98;font-weight:500;letter-spacing:-.04em;margin:22px 0;color:#fff4de;animation:xmas-in 1.4s both}
+.xmas-date{font-size:clamp(16px,2vw,24px);color:#e7c68c;margin:18px 0}
+.xmas-greeting{font-size:clamp(19px,2.4vw,32px);max-width:620px;line-height:1.35;animation:xmas-in 1.6s .35s both}
+.xmas-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.xmas-actions a,.gift-close{border:1px solid #e7c68c;border-radius:999px;padding:13px 20px;text-decoration:none;color:#fff4de;font:inherit;font-weight:600;cursor:pointer;background:transparent}
+.xmas-actions a:first-child{background:#e7c68c;color:#142e38}
+.xmas-stars circle{animation:xmas-twinkle 4s ease-in-out infinite alternate}
+.xmas-stars circle:nth-child(3n){animation-delay:-2s}.xmas-stars circle:nth-child(3n+1){animation-delay:-1s}
+.xmas-water{animation:xmas-water 9s ease-in-out infinite alternate}
+.xmas-comet{stroke-dasharray:30 1100;animation:xmas-comet 7s linear infinite}
+@keyframes xmas-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes xmas-twinkle{from{opacity:.15}to{opacity:1}}
+@keyframes xmas-water{from{transform:translateX(-22px)}to{transform:translateX(26px)}}
+@keyframes xmas-comet{from{stroke-dashoffset:0}to{stroke-dashoffset:-1130}}
+.xmas-next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0 18px}
+.xmas-stop{border:1px solid #ffffff36;border-radius:16px;padding:20px;min-width:0;background:#ffffff0b}
+.xmas-stop small{color:#f0d7be;display:block;font-size:12px;letter-spacing:.06em;margin-bottom:12px}
+.xmas-stop strong{font-family:var(--serif);font-weight:500;font-size:clamp(24px,3vw,40px);display:block}
+.xmas-stop span{display:block;color:#d2e3e3;font-size:14px;margin-top:8px}
+.xmas-gift{position:relative;background:#f5eee1;color:#244348;border:1px solid #c8b68e;border-radius:28px;padding:clamp(24px,5vw,65px);margin:35px 0 20px;scroll-margin-top:20px}
+.xmas-gift summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:22px}.xmas-gift summary::-webkit-details-marker{display:none}
+.xmas-gift summary:after{content:'+';font-size:36px;margin-left:auto;color:#8a724a}.xmas-gift[open] summary:after{content:'−'}
+.gift-icon{width:62px;height:62px;flex-shrink:0;color:#977342}
+.xmas-gift h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,5vw,64px);line-height:1.02;margin:5px 0}
+.gift-hint{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#806641}
+.gift-story{max-width:760px;margin:30px auto 10px;font-family:var(--serif);font-size:clamp(19px,2.2vw,26px);line-height:1.6}
+.gift-story p{margin:0 0 1em}.gift-sign{font-style:italic;color:#806641}
+.xmas-route-key{font-size:13px;color:#d2e3e3}
+@media(max-width:650px){.xmas-stage{min-height:620px;border-radius:22px;padding:30px 24px}.xmas-stage:after{background:linear-gradient(0deg,#081c28ed,#081c2877 72%,#081c2833)}.xmas-copy{align-self:end}.xmas-next{grid-template-columns:1fr;gap:10px}.xmas-stop{padding:16px}.gift-icon{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.xmas-stage *, .xmas-stage *:before{animation:none!important}}
+</style>
 </head>
 <body>
 
@@ -592,7 +630,10 @@ filter:blur(10px);opacity:.78;transform:rotate(-1.4deg)}
     </div>
     <nav class="langs" aria-label="Sprache / Language / Idioma / Språk"><button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="no" aria-pressed="false" lang="nb" title="Norsk bokmål">NO</button></nav>
   </header>
-  <section class="hero">
+<section class="xmas-stage" aria-labelledby="xmasTitle">
+<svg class="xmas-scene" viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="xsSky" x2="0" y2="1"><stop stop-color="#10283f"/><stop offset=".58" stop-color="#7e6a76"/><stop offset="1" stop-color="#d9a673"/></linearGradient><linearGradient id="xsSea" x2="0" y2="1"><stop stop-color="#357b83"/><stop offset="1" stop-color="#092b3c"/></linearGradient><radialGradient id="xsGlow"><stop stop-color="#ffe4ab" stop-opacity=".85"/><stop offset="1" stop-color="#eeb27c" stop-opacity="0"/></radialGradient></defs><rect width="1400" height="720" fill="url(#xsSky)"/><g class="xmas-stars"><circle cx="64" cy="34" r="2.4" fill="#ffe5ac"/><circle cx="201" cy="107" r="1.2" fill="#ffe5ac"/><circle cx="338" cy="180" r="1.2" fill="#ffe5ac"/><circle cx="475" cy="253" r="1.2" fill="#ffe5ac"/><circle cx="612" cy="46" r="1.2" fill="#ffe5ac"/><circle cx="749" cy="119" r="1.2" fill="#ffe5ac"/><circle cx="886" cy="192" r="1.2" fill="#ffe5ac"/><circle cx="1023" cy="265" r="2.4" fill="#ffe5ac"/><circle cx="1160" cy="58" r="1.2" fill="#ffe5ac"/><circle cx="1297" cy="131" r="1.2" fill="#ffe5ac"/><circle cx="44" cy="204" r="1.2" fill="#ffe5ac"/><circle cx="181" cy="277" r="1.2" fill="#ffe5ac"/><circle cx="318" cy="70" r="1.2" fill="#ffe5ac"/><circle cx="455" cy="143" r="1.2" fill="#ffe5ac"/><circle cx="592" cy="216" r="2.4" fill="#ffe5ac"/><circle cx="729" cy="289" r="1.2" fill="#ffe5ac"/><circle cx="866" cy="82" r="1.2" fill="#ffe5ac"/><circle cx="1003" cy="155" r="1.2" fill="#ffe5ac"/><circle cx="1140" cy="228" r="1.2" fill="#ffe5ac"/><circle cx="1277" cy="21" r="1.2" fill="#ffe5ac"/><circle cx="24" cy="94" r="1.2" fill="#ffe5ac"/><circle cx="161" cy="167" r="2.4" fill="#ffe5ac"/><circle cx="298" cy="240" r="1.2" fill="#ffe5ac"/><circle cx="435" cy="33" r="1.2" fill="#ffe5ac"/><circle cx="572" cy="106" r="1.2" fill="#ffe5ac"/><circle cx="709" cy="179" r="1.2" fill="#ffe5ac"/><circle cx="846" cy="252" r="1.2" fill="#ffe5ac"/><circle cx="983" cy="45" r="1.2" fill="#ffe5ac"/><circle cx="1120" cy="118" r="2.4" fill="#ffe5ac"/><circle cx="1257" cy="191" r="1.2" fill="#ffe5ac"/><circle cx="1394" cy="264" r="1.2" fill="#ffe5ac"/><circle cx="141" cy="57" r="1.2" fill="#ffe5ac"/><circle cx="278" cy="130" r="1.2" fill="#ffe5ac"/><circle cx="415" cy="203" r="1.2" fill="#ffe5ac"/><circle cx="552" cy="276" r="1.2" fill="#ffe5ac"/><circle cx="689" cy="69" r="2.4" fill="#ffe5ac"/><circle cx="826" cy="142" r="1.2" fill="#ffe5ac"/><circle cx="963" cy="215" r="1.2" fill="#ffe5ac"/><circle cx="1100" cy="288" r="1.2" fill="#ffe5ac"/><circle cx="1237" cy="81" r="1.2" fill="#ffe5ac"/><circle cx="1374" cy="154" r="1.2" fill="#ffe5ac"/><circle cx="121" cy="227" r="1.2" fill="#ffe5ac"/><circle cx="258" cy="20" r="2.4" fill="#ffe5ac"/><circle cx="395" cy="93" r="1.2" fill="#ffe5ac"/><circle cx="532" cy="166" r="1.2" fill="#ffe5ac"/><circle cx="669" cy="239" r="1.2" fill="#ffe5ac"/><circle cx="806" cy="32" r="1.2" fill="#ffe5ac"/><circle cx="943" cy="105" r="1.2" fill="#ffe5ac"/></g><circle cx="1020" cy="320" r="220" fill="url(#xsGlow)"/><circle cx="1020" cy="345" r="65" fill="#ffdfaa"/><path d="M0 416Q360 400 620 418T1400 409V720H0Z" fill="url(#xsSea)"/><g class="xmas-water" fill="none" stroke="#f8d69c" opacity=".58" stroke-linecap="round"><path d="M980 425q20 -4 40 0" stroke-width="1"/><path d="M968 437q30 -4 65 0" stroke-width="2"/><path d="M956 449q40 -4 90 0" stroke-width="3"/><path d="M944 461q50 -4 115 0" stroke-width="1"/><path d="M932 473q60 -4 140 0" stroke-width="2"/><path d="M920 485q70 -4 165 0" stroke-width="3"/><path d="M908 497q80 -4 190 0" stroke-width="1"/><path d="M896 509q90 -4 215 0" stroke-width="2"/><path d="M884 521q100 -4 240 0" stroke-width="3"/><path d="M872 533q110 -4 265 0" stroke-width="1"/><path d="M860 545q120 -4 290 0" stroke-width="2"/><path d="M848 557q130 -4 315 0" stroke-width="3"/><path d="M836 569q140 -4 340 0" stroke-width="1"/><path d="M824 581q150 -4 365 0" stroke-width="2"/></g><path d="M0 670Q480 605 760 665T1400 625V720H0Z" fill="#182e33"/><g fill="#102c34"><path d="M1130 625Q1160 432 1200 226L1211 226Q1186 431 1182 625Z"/><path d="M1202 230Q1120 108 1001 179Q1108 154 1202 230M1204 230Q1161 92 1100 91Q1154 163 1204 230M1206 230Q1253 88 1354 104Q1267 145 1206 230M1206 230Q1324 146 1414 213Q1302 184 1206 230M1206 230Q1301 237 1343 327Q1281 264 1206 230M1202 230Q1110 223 1050 316Q1126 255 1202 230"/></g><g transform="translate(560 145) scale(.65)"><g fill="#102c34"><path d="M1130 625Q1160 432 1200 226L1211 226Q1186 431 1182 625Z"/><path d="M1202 230Q1120 108 1001 179Q1108 154 1202 230M1204 230Q1161 92 1100 91Q1154 163 1204 230M1206 230Q1253 88 1354 104Q1267 145 1206 230M1206 230Q1324 146 1414 213Q1302 184 1206 230M1206 230Q1301 237 1343 327Q1281 264 1206 230M1202 230Q1110 223 1050 316Q1126 255 1202 230"/></g></g><path class="xmas-comet" d="M520 240Q910 24 1360 105" fill="none" stroke="#ffe0a2" stroke-width="3" stroke-linecap="round"/><path d="M1050 89l4 14 14 4-14 4-4 14-4-14-14-4 14-4Z" fill="#fff1bc"/></svg>
+<div class="xmas-copy"><div class="xmas-kicker" id="xmasKicker"></div><h1 id="xmasTitle"></h1><p class="xmas-date">20.12.2026 — 07.01.2027</p><p class="xmas-greeting" id="xmasGreeting"></p><div class="xmas-actions"><a href="#xmasGift" id="xmasGiftLink"></a><a href="#yearReview" id="xmasReviewLink"></a></div></div></section>
+  <section class="hero" id="yearReview">
     <div class="copy"><h1 id="title"></h1><p class="intro" id="intro"></p><div class="flair" id="flair"></div></div>
     <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Reisefotos" id="photoGallery">
       <article class="feature" id="galleryFeature" tabindex="0" aria-label="Reisefotos: mit Pfeiltasten oder Wischen wechseln">
@@ -636,10 +677,11 @@ filter:blur(10px);opacity:.78;transform:rotate(-1.4deg)}
     <div class="december-kicker" id="decemberKicker"></div>
     <h2 class="december-title" id="decemberTitle"></h2>
     <div class="december-choices" id="decemberChoices"></div>
-    <div class="december-tail" id="decemberTail"></div>
+    <div class="december-tail" id="decemberTail"></div><div class="xmas-next" id="xmasNext"></div><div class="xmas-route-key" id="xmasRouteKey"></div>
   </div>
 </section>
 
+<details class="xmas-gift" id="xmasGift"><summary><svg class="gift-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="10" y="25" width="44" height="31" rx="3"/><rect x="7" y="19" width="50" height="10" rx="2"/><path d="M32 19v37M32 19C8 20 13 0 24 8c5 3 8 11 8 11Zm0 0C56 20 51 0 40 8c-5 3-8 11-8 11Z"/></svg><div><div class="gift-hint" id="giftHint"></div><h2 id="giftTitle"></h2></div></summary><div class="gift-story" id="giftStory"></div></details>
   <div class="foot"><span><b>Sabine &amp; Bruno</b></span><span id="footright"></span></div>
 </div>
 <script>
@@ -706,7 +748,7 @@ COPY.en.rhelper="Tap a month to see the route.";
 COPY.es.rhelper="Toca un mes para ver la ruta.";
 
 const PHOTO_ORDER=['ali','bre','kre','ant'];
-const LEGS=[['ali','bre',1790,'flight','aug'],['bre','kre',2350,'flight','sep'],['kre','bre',2350,'flight','sep'],['bre','ant',2474,'flight','oct'],['ant','bre',2474,'flight','oct'],['ant','ali',2757,'flight','oct'],['ali','bre',2136,'car','oct']];
+const LEGS=[['ali','bre',1790,'flight','aug'],['bre','kre',2350,'flight','sep'],['kre','bre',2350,'flight','sep'],['bre','ant',2474,'flight','oct'],['ant','bre',2474,'flight','oct'],['ant','ali',2757,'flight','oct'],['ali','bre',1790,'flight','oct']];
 const PATHS=[
  'M238.2 498.4Q373.5 338.5 448.3 142.9',
  'M448.3 142.9Q572 365 818.3 571.1',
@@ -714,7 +756,7 @@ const PATHS=[
  'M448.3 142.9Q729 290 944.2 533.7',
  'M944.2 533.7Q667 310 448.3 142.9',
  'M944.2 533.7Q592 590 238.2 498.4',
- 'M238.2 498.4Q351.8 339.0 366.8 309.0Q408.8 199.0 448.3 142.9'
+ 'M238.2 498.4Q373.5 338.5 448.3 142.9'
 ];
 const MONTHS=['aug','sep','oct'];
 const MAPSTART={ali:'aug',bre:'sep',kre:'sep',ant:'oct'};
@@ -886,6 +928,12 @@ LABELS.no={
  all:"Sammen dit · hver vår vei hjem",flights:"Tur-retur med fly",sections:"Tre reiseetapper"
 };
 
+
+const XMAS={"de":{"kicker":"Sabine & Bruno · Weihnachtspost 2026","hero":"Weihnachten unter Palmen.","greeting":"Wir wünschen euch frohe Weihnachten und ein glückliches neues Jahr 2027!","giftLink":"Unser kleines Weihnachtsgeschenk","review":"Unser Reisejahr entdecken ↓","dec":["Das nächste Kapitel · 2026 / 2027","Das Fragezeichen ist gelöst.","Dieses Jahr feiern wir am Roten Meer.","Vom 20. Dezember bis zum 7. Januar sind wir in Marsa Alam. Danach geht es zurück nach Bremen und voraussichtlich Ende Januar weiter nach Finestrat."],"stops":[["20.12.2026 – 07.01.2027","Marsa Alam","Weihnachten und Jahreswechsel am Roten Meer"],["Ab 07.01.2027","Bremen","Zurück in den Norden"],["Voraussichtlich Ende Januar","Finestrat","Wieder an die Costa Blanca"]],"routeKey":"Reiseausblick · Die letzte Etappe ist noch vorläufig.","hint":"Eine kleine Geschichte zum Auspacken","title":"Der Stern, der keinen Koffer brauchte","story":["Es war einmal ein kleiner Weihnachtsstern, der über Bremen leuchtete. Als er die vielen Reisenden sah, fragte er sich, warum alle so große Koffer brauchten. Er selbst hatte nur sein Licht.","Der Wind erzählte ihm von Finestrat, von den Bergen Kretas und von den warmen Nächten an der türkischen Riviera. Schließlich zog er weiter bis ans Rote Meer, wo die Palmen im Abendwind rauschten.","Dort bemerkte er, dass er an jedem Ort etwas zurückgelassen hatte: einen kleinen Lichtpunkt. Nicht auf der Landkarte, sondern in den Erinnerungen der Menschen, die ihn gesehen hatten.","Da verstand der Stern: Die schönsten Dinge auf einer Reise passen in keinen Koffer. Es sind die Menschen, an die man denkt, die Geschichten, die man miteinander teilt, und die Freude darüber, sich wiederzusehen.","Ein kleines Stück dieses Lichts schicken wir euch zu Weihnachten."],"sign":"Frohe Weihnachten · Sabine & Bruno","back":"Bruno → Alicante → Bremen","oct":"Gemeinsam ging es von Bremen in die Nähe von Alanya. Auf dem Rückweg flog ich nach Bremen, Bruno flog zunächst nach Alicante und anschließend ebenfalls nach Bremen.","solo":"Bruno flog von der Türkei nach Alicante und von dort weiter nach Bremen. Das Auto wurde nicht nach Deutschland gefahren.","place":"Ich flog zurück nach Bremen. Bruno flog über Alicante ebenfalls nach Bremen.","foot":"Flugstrecken = ungefähre Luftlinie","moment":"Brunos Rückflug","desc":"Bruno flog von Alicante nach Bremen."},"en":{"kicker":"Sabine & Bruno · Christmas greetings 2026","hero":"Christmas under palm trees.","greeting":"Wishing you a merry Christmas and a happy new year 2027!","giftLink":"Our little Christmas gift","review":"Explore our year of travel ↓","dec":["The next chapter · 2026 / 2027","The mystery is solved.","This year we celebrate by the Red Sea.","From 20 December to 7 January we will be in Marsa Alam. Then back to Bremen, and probably on to Finestrat in late January."],"stops":[["20 Dec 2026 – 7 Jan 2027","Marsa Alam","Christmas and New Year by the Red Sea"],["From 7 January","Bremen","Back to northern Germany"],["Probably late January","Finestrat","Back to the Costa Blanca"]],"routeKey":"Looking ahead · The final leg is tentative.","hint":"A little story to unwrap","title":"The star that needed no suitcase","story":["Once upon a time a little Christmas star shone above Bremen. Seeing all the travellers, it wondered why everyone needed such big suitcases. All it carried was its light.","The wind told it about Finestrat, the mountains of Crete and warm nights on the Turkish Riviera. Finally it travelled to the Red Sea, where palm trees rustled in the evening breeze.","There it realised it had left a tiny light behind in every place. Not on a map, but in the memories of those who had seen it.","The star understood: the best things about travelling fit in no suitcase. They are the people we think of, the stories we share and the joy of seeing each other again.","We send you a little piece of that light this Christmas."],"sign":"Merry Christmas · Sabine & Bruno","back":"Bruno → Alicante → Bremen","oct":"We travelled together from Bremen to the area near Alanya. On the way home I flew to Bremen, while Bruno flew first to Alicante and then to Bremen.","solo":"Bruno flew from Turkey to Alicante and then on to Bremen. He did not drive the car back to Germany.","place":"I flew back to Bremen. Bruno also flew back to Bremen, via Alicante.","foot":"Flight distances = approximate straight-line distances","moment":"Bruno's return flight","desc":"Bruno flew from Alicante to Bremen."},"es":{"kicker":"Sabine y Bruno · Navidad 2026","hero":"Navidad bajo las palmeras.","greeting":"¡Os deseamos una feliz Navidad y un maravilloso año 2027!","giftLink":"Nuestro pequeño regalo de Navidad","review":"Descubrir nuestro año de viajes ↓","dec":["El próximo capítulo · 2026 / 2027","¡Misterio resuelto!","Este año celebramos junto al mar Rojo.","Del 20 de diciembre al 7 de enero estaremos en Marsa Alam. Después regresaremos a Bremen y probablemente a finales de enero a Finestrat."],"stops":[["20 dic 2026 – 7 ene 2027","Marsa Alam","Navidad y Año Nuevo junto al mar Rojo"],["Desde el 7 de enero","Bremen","De vuelta al norte"],["Probablemente a finales de enero","Finestrat","De nuevo en la Costa Blanca"]],"routeKey":"Próximos viajes · La última etapa es provisional.","hint":"Un pequeño cuento para abrir","title":"La estrella que no necesitaba maleta","story":["Érase una vez una pequeña estrella de Navidad que brillaba sobre Bremen. Al ver a tantos viajeros, se preguntó por qué todos necesitaban maletas tan grandes. Ella solo llevaba su luz.","El viento le habló de Finestrat, de las montañas de Creta y de las noches cálidas de la Riviera turca. Finalmente viajó hasta el mar Rojo, donde las palmeras susurraban al atardecer.","Allí descubrió que había dejado una pequeña luz en cada lugar. No en el mapa, sino en los recuerdos de quienes la habían visto.","La estrella comprendió que lo más bonito de viajar no cabe en ninguna maleta: las personas en las que pensamos, las historias que compartimos y la alegría de volver a encontrarnos.","Esta Navidad os enviamos un pedacito de esa luz."],"sign":"Feliz Navidad · Sabine y Bruno","back":"Bruno → Alicante → Bremen","oct":"Viajamos juntos desde Bremen hasta cerca de Alanya. Yo regresé en avión a Bremen, mientras Bruno voló primero a Alicante y después a Bremen.","solo":"Bruno voló desde Turquía a Alicante y luego a Bremen. No llevó el coche a Alemania por carretera.","place":"Regresé en avión a Bremen. Bruno también voló a Bremen, vía Alicante.","foot":"Distancias aéreas aproximadas en línea recta","moment":"Vuelo de regreso de Bruno","desc":"Bruno voló desde Alicante a Bremen."},"no":{"kicker":"Sabine & Bruno · Julehilsen 2026","hero":"Jul under palmene.","greeting":"Vi ønsker dere en riktig god jul og et godt nytt år 2027!","giftLink":"Vår lille julegave","review":"Oppdag reiseåret vårt ↓","dec":["Neste kapittel · 2026 / 2027","Nå er gåten løst!","I år feirer vi ved Rødehavet.","Fra 20. desember til 7. januar er vi i Marsa Alam. Deretter reiser vi tilbake til Bremen, og trolig videre til Finestrat i slutten av januar."],"stops":[["20.12.2026 – 07.01.2027","Marsa Alam","Jul og nyttår ved Rødehavet"],["Fra 7. januar","Bremen","Tilbake til Nord-Tyskland"],["Trolig i slutten av januar","Finestrat","Tilbake til Costa Blanca"]],"routeKey":"Neste reiser · Den siste etappen er foreløpig.","hint":"En liten fortelling å pakke opp","title":"Stjernen som ikke trengte koffert","story":["Det var en gang en liten julestjerne som lyste over Bremen. Da den så alle de reisende, undret den seg over hvorfor alle trengte så store kofferter. Selv hadde den bare lyset sitt.","Vinden fortalte om Finestrat, fjellene på Kreta og de varme nettene på den tyrkiske rivieraen. Til slutt reiste den til Rødehavet, der palmene raslet i kveldsvinden.","Der oppdaget den at den hadde etterlatt et lite lys på hvert sted. Ikke på kartet, men i minnene til dem som hadde sett den.","Stjernen forstod at det beste ved en reise ikke får plass i en koffert. Det er menneskene vi tenker på, historiene vi deler, og gleden ved å møtes igjen.","Til jul sender vi dere en liten bit av dette lyset."],"sign":"God jul · Sabine & Bruno","back":"Bruno → Alicante → Bremen","oct":"Vi reiste sammen fra Bremen til området nær Alanya. Jeg fløy tilbake til Bremen, mens Bruno først fløy til Alicante og deretter til Bremen.","solo":"Bruno fløy fra Tyrkia til Alicante og videre til Bremen. Han kjørte ikke bilen tilbake til Tyskland.","place":"Jeg fløy tilbake til Bremen. Bruno fløy også til Bremen, via Alicante.","foot":"Flystrekninger = omtrentlig luftlinje","moment":"Brunos hjemreise","desc":"Bruno fløy fra Alicante til Bremen."}};
+for(const k of Object.keys(XMAS)){const x=XMAS[k],c=COPY[k],t=LABELS[k]; Object.assign(DECEMBER[k],{kicker:x.dec[0],title:x.dec[1],choices:x.dec[2],tail:x.dec[3]});Object.assign(t,{bruno:x.back,octDesc:x.oct,octBruno:x.solo});c.places[3].copy[5]=x.place;c.desc[5]=x.solo;c.desc[6]=x.desc;c.moment[6]=x.moment;c.foot=x.foot;}
+function renderXmas(){const x=XMAS[lang];for(const [id,key] of Object.entries({xmasKicker:'kicker',xmasTitle:'hero',xmasGreeting:'greeting',xmasGiftLink:'giftLink',xmasReviewLink:'review',giftHint:'hint',giftTitle:'title',xmasRouteKey:'routeKey'}))$(id).textContent=x[key];$('xmasNext').innerHTML=x.stops.map(a=>'<article class="xmas-stop"><small>'+a[0]+'</small><strong>'+a[1]+'</strong><span>'+a[2]+'</span></article>').join('');$('giftStory').innerHTML=x.story.map(p=>'<p>'+p+'</p>').join('')+'<p class="gift-sign">'+x.sign+'</p>';}
+$('xmasGiftLink').addEventListener('click',()=>{$('xmasGift').open=true;});
+
 function photoSet(key){
  photo=key;const c=COPY[lang].photos[key],im=$('fimg');
  const feature=$('galleryFeature');
@@ -967,7 +1015,7 @@ function renderRoutes(){
    g.appendChild(white);
    const line=document.createElementNS('http://www.w3.org/2000/svg','path');
    line.setAttribute('d',pathFor(i));
-   line.setAttribute('class',(i===6?'travel-car':'travel-flight')+(isDim?' is-dim':''));
+   line.setAttribute('class','travel-flight'+(isDim?' is-dim':''));
    line.style.animationDelay=`${(i%3)*-.35}s`;
    g.appendChild(line);
  }
@@ -984,7 +1032,7 @@ function updateControls(){const c=COPY[lang],t=LABELS[lang];
  const month=c.months[activeMonth];let title,desc,kicker,details,travelInfo;
  if(activeMonth==='aug'){title=t.augTitle;desc=t.augDesc;kicker=c.moment[0];travelInfo=`${c.mode.flight} · ${num(1790)}`;details=[month,c.mode.flight,num(1790)];}
  else if(activeMonth==='sep'){title=t.sepTitle;desc=t.sepDesc;kicker=c.moment[1];travelInfo=`${t.flights} · 2 × ${num(2350)}`;details=[month,t.flights,`2 × ${num(2350)}`];}
- else{title=t.octTitle;desc=activeBranch==='sabine'?t.octSabine:activeBranch==='bruno'?t.octBruno:t.octDesc;kicker=t.before;travelInfo=activeBranch==='sabine'?t.sabine:activeBranch==='bruno'?t.bruno:t.all;details=activeBranch==='sabine'?[month,c.mode.flight,t.sabine]:activeBranch==='bruno'?[month,c.mode.flight,c.mode.car]:[month,c.mode.flight,t.all];}
+ else{title=t.octTitle;desc=activeBranch==='sabine'?t.octSabine:activeBranch==='bruno'?t.octBruno:t.octDesc;kicker=t.before;travelInfo=activeBranch==='sabine'?t.sabine:activeBranch==='bruno'?t.bruno:t.all;details=activeBranch==='sabine'?[month,c.mode.flight,t.sabine]:activeBranch==='bruno'?[month,c.mode.flight,t.bruno]:[month,c.mode.flight,t.all];}
  $('routek').textContent=t.monthIntro;$('routeh').textContent=title;$('routem').textContent=travelInfo;
  $('cd').textContent=desc;
  renderTabs();updateMonthTimeline();renderRoutes();
@@ -1011,7 +1059,7 @@ function render(){const c=COPY[lang],d=DECEMBER[lang];document.documentElement.l
  $('photoPrev').setAttribute('aria-label',lang==='de'?'Vorheriges Foto':lang==='en'?'Previous photo':lang==='no'?'Forrige bilde':'Foto anterior');
  $('photoNext').setAttribute('aria-label',lang==='de'?'Nächstes Foto':lang==='en'?'Next photo':lang==='no'?'Neste bilde':'Foto siguiente');$('decemberKicker').textContent=d.kicker;$('decemberTitle').textContent=d.title;$('decemberChoices').textContent=d.choices;$('decemberTail').textContent=d.tail;
  $('eyebrow').innerHTML=c.eyebrow;$('brandtext').textContent=c.brand;$('title').innerHTML=c.title;$('intro').textContent=c.intro;$('flair').innerHTML=c.flair;$('rtitle').innerHTML=c.rtitle;$('rhelper').textContent=c.rhelper;$('footright').textContent=c.footright;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
- renderPicks();photoSet(photo);renderMonthTimeline();labels();updateControls();renderPlaces();}
+ renderPicks();photoSet(photo);renderMonthTimeline();labels();updateControls();renderPlaces();renderXmas();}
 function galleryMove(step){const index=PHOTO_ORDER.indexOf(photo);photoSet(PHOTO_ORDER[(index+step+PHOTO_ORDER.length)%PHOTO_ORDER.length]);}
 $('photoPrev').addEventListener('click',()=>galleryMove(-1));
 $('photoNext').addEventListener('click',()=>galleryMove(1));
