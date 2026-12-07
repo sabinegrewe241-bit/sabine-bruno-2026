@@ -633,6 +633,37 @@ html{scroll-behavior:smooth}
 @media(max-width:650px){.xmas-stage{min-height:660px;padding-bottom:50px}.xmas-stage:after{background:linear-gradient(0deg,#081c28ed,#081c2890 55%,#081c2815)}.xmas-christmas-star{right:7%;top:6%;width:155px}.xmas-photo-credit{font-size:9px;bottom:10px}}
 @media(prefers-reduced-motion:reduce){.xmas-photo,.star-halo,.star-core{animation:none!important}}
 </style>
+<style id="christmas-v4">
+.xmas-stage{min-height:min(930px,91svh);margin:8px 0 24px;border-radius:26px;background:#172a38}
+.xmas-stage:after{background:linear-gradient(90deg,#081b28db 0%,#081b2877 45%,transparent 90%),linear-gradient(0deg,#101d2f66,transparent 30%);z-index:-2}
+.xmas-photo{background-image:url("https://upload.wikimedia.org/wikipedia/commons/0/07/Sunset_in_Marsa_Allam.jpg");background-position:center 55%;animation:slow-camera 32s ease-in-out infinite alternate}
+.xmas-stage h1{font-size:clamp(54px,8.5vw,132px);max-width:950px;line-height:.91}
+.xmas-copy{max-width:850px}.xmas-kicker{font-size:13px}.xmas-greeting{max-width:560px}
+.xmas-christmas-star{right:11%;top:9%;width:clamp(140px,20vw,275px)}
+.xmas-sparkles{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.xmas-sparkles circle{animation:star-glow 3.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.xmas-sparkles circle:nth-child(3n){animation-delay:-2s}.xmas-sparkles circle:nth-child(3n+1){animation-delay:-1s}
+.year-review{border:1px solid #d5c7ac;background:#fbf8f1;border-radius:23px;margin:0 0 26px;overflow:hidden}
+.year-review>summary{display:flex;align-items:center;gap:18px;padding:clamp(22px,3vw,40px);cursor:pointer;list-style:none;color:#254349}
+.year-review>summary::-webkit-details-marker{display:none}.year-review>summary::after{content:'+';font-size:40px;font-weight:300;margin-left:auto;color:#997743}.year-review[open]>summary::after{content:'−'}
+.review-heading{font-family:var(--serif);font-size:clamp(29px,4vw,52px);line-height:1.04;font-weight:500;display:block}
+.review-caption{font-size:14px;color:#806641;display:block;margin-top:8px}
+.review-body{padding:0 clamp(12px,2.4vw,35px) 25px}.review-body .hero{padding-top:24px}
+.map-humor{font-size:16px;color:#806641;font-style:italic;line-height:1.5;margin:12px 0 25px;max-width:830px}
+.month-timeline{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.month-timeline::before,.month-timeline::after{left:12.5%!important}.month-timeline::before{width:75%!important}.month-timeline::after{width:calc(75% * var(--step) / 3)!important}
+.mapbox{aspect-ratio:1200/910!important}
+.mapbox .label.egy{font-weight:750;color:#254349;text-align:right;max-width:150px}
+.december{background:linear-gradient(90deg,#102e39f5 0%,#173b43d9 48%,#112e3970 100%),url("https://upload.wikimedia.org/wikipedia/commons/5/5a/Sonnenuntergang_in_Marsa_Alam_2H1A2137WI.jpg") center 48%/cover}
+.december-inner{max-width:100%;width:100%}.december-tail{max-width:780px}
+.year-end{margin-top:30px;border-top:1px solid #f0d7be60;padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.year-end h3{font-family:var(--serif);font-size:clamp(25px,3.8vw,48px);font-weight:500;line-height:1.08;color:#f0d7be;margin:0 0 9px}
+.year-end p{font-size:16px;line-height:1.5;max-width:490px;color:#f9f2e7}
+.year-end-credit{font-size:10px;color:#d2e3e3;margin-top:17px}.year-end-credit a{color:inherit}
+.gift-author{border-top:1px solid #c8b68e;margin-top:25px;padding-top:14px;font:14px/1.5 system-ui,sans-serif;color:#806641}
+@media(max-width:650px){.xmas-stage{min-height:690px}.xmas-stage:after{background:linear-gradient(0deg,#081c28f5,#081c28a0 42%,#081c2815 92%)}.xmas-stage h1{font-size:clamp(48px,12vw,80px)}.xmas-christmas-star{width:145px;right:9%;top:9%}.month-step .month-name{font-size:12px!important}.review-body{padding:0 10px 20px}.year-end{grid-template-columns:1fr}.mapbox .label.egy{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.xmas-sparkles circle{animation:none!important}}
+</style>
 </head>
 <body>
 
@@ -648,9 +679,9 @@ html{scroll-behavior:smooth}
 <section class="xmas-stage" aria-labelledby="xmasTitle">
 <div class="xmas-photo" aria-hidden="true"></div>
 <svg class="xmas-christmas-star" viewBox="0 0 220 220" aria-hidden="true"><defs><radialGradient id="starHalo"><stop stop-color="#fff5c3" stop-opacity=".85"/><stop offset=".25" stop-color="#f8d08c" stop-opacity=".3"/><stop offset="1" stop-color="#ffce76" stop-opacity="0"/></radialGradient><linearGradient id="starGold" x2="1" y2="1"><stop stop-color="#fff9de"/><stop offset=".5" stop-color="#ffe4a0"/><stop offset="1" stop-color="#d89c46"/></linearGradient></defs><circle class="star-halo" cx="110" cy="110" r="104" fill="url(#starHalo)"/><g class="star-core"><path d="M110 8 121 83 165 55 138 99 212 110 138 121 165 165 121 137 110 212 99 137 55 165 82 121 8 110 82 99 55 55 99 83Z" fill="url(#starGold)"/><path d="M110 38 116 102 182 110 116 117 110 182 103 117 38 110 103 102Z" fill="#fffdf3"/><circle cx="110" cy="110" r="8" fill="#fff"/></g></svg>
-<div class="xmas-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Sonnenaufgang_%C3%BCber_dem_Roten_Meer,_%C3%84gypten_2H1A1446WI.jpg" target="_blank" rel="noopener">Marsa Alam · Kora27 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></div>
-<div class="xmas-copy"><div class="xmas-kicker" id="xmasKicker"></div><h1 id="xmasTitle"></h1><p class="xmas-date">20.12.2026 — 07.01.2027</p><p class="xmas-greeting" id="xmasGreeting"></p><div class="xmas-actions"><a href="#xmasGift" id="xmasGiftLink"></a><a href="#yearReview" id="xmasReviewLink"></a></div></div></section>
-  <section class="hero" id="yearReview">
+<div class="xmas-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Sunset_in_Marsa_Allam.jpg" target="_blank" rel="noopener">Marsa Alam · Ahmed Deif / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></div>
+<svg class="xmas-sparkles" viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="64" cy="34" r="2.5" fill="#ffe5ac" opacity="0.85"/><circle cx="201" cy="107" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="338" cy="180" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="475" cy="253" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="612" cy="46" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="749" cy="119" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="886" cy="192" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="1023" cy="265" r="2.5" fill="#ffe5ac" opacity="0.45"/><circle cx="1160" cy="58" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1297" cy="131" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="44" cy="204" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="181" cy="277" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="318" cy="70" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="455" cy="143" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="592" cy="216" r="2.5" fill="#ffe5ac" opacity="0.45"/><circle cx="729" cy="289" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="866" cy="82" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1003" cy="155" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1140" cy="228" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="1277" cy="21" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="24" cy="94" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="161" cy="167" r="2.5" fill="#ffe5ac" opacity="0.85"/><circle cx="298" cy="240" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="435" cy="33" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="572" cy="106" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="709" cy="179" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="846" cy="252" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="983" cy="45" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="1120" cy="118" r="2.5" fill="#ffe5ac" opacity="0.45"/><circle cx="1257" cy="191" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1394" cy="264" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="141" cy="57" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="278" cy="130" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="415" cy="203" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="552" cy="276" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="689" cy="69" r="2.5" fill="#ffe5ac" opacity="0.45"/><circle cx="826" cy="142" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="963" cy="215" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1100" cy="288" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="1237" cy="81" r="1.1" fill="#ffe5ac" opacity="0.85"/><circle cx="1374" cy="154" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="121" cy="227" r="1.1" fill="#ffe5ac" opacity="0.45"/><circle cx="258" cy="20" r="2.5" fill="#ffe5ac" opacity="0.85"/><circle cx="395" cy="93" r="1.1" fill="#ffe5ac" opacity="0.45"/></svg><div class="xmas-copy"><div class="xmas-kicker" id="xmasKicker"></div><h1 id="xmasTitle"></h1><p class="xmas-date">20.12.2026 — 07.01.2027</p><p class="xmas-greeting" id="xmasGreeting"></p><div class="xmas-actions"><a href="#xmasGift" id="xmasGiftLink"></a><a href="#yearReview" id="xmasReviewLink"></a></div></div></section>
+<details class="year-review" id="yearReview"><summary><span><span class="review-heading" id="reviewHeading"></span><span class="review-caption" id="reviewCaption"></span></span></summary><div class="review-body"><section class="hero">
     <div class="copy"><h1 id="title"></h1><p class="intro" id="intro"></p><div class="flair" id="flair"></div></div>
     <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Reisefotos" id="photoGallery">
       <article class="feature" id="galleryFeature" tabindex="0" aria-label="Reisefotos: mit Pfeiltasten oder Wischen wechseln">
@@ -665,19 +696,19 @@ html{scroll-behavior:smooth}
   </section>
   <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1600 100" preserveAspectRatio="none"><path d="M0 58c114 18 187 34 304 20 114-13 175-52 297-49 116 3 166 45 287 49 134 5 176-34 307-45 155-13 252 18 405 24V100H0z"></path><path class="stroke" d="M0 57c114 18 187 34 304 20 114-13 175-52 297-49 116 3 166 45 287 49 134 5 176-34 307-45 155-13 252 18 405 24"></path></svg></div>
   <section>
-    <div class="routes-head"><h2 id="rtitle"></h2><div class="routes-helper" id="rhelper"></div></div>
+    <div class="routes-head"><h2 id="rtitle"></h2><div class="routes-helper" id="rhelper"></div></div><p class="map-humor" id="mapHumor"></p>
     <div class="routes">
       <div class="panel leftpanel">
         <nav class="month-timeline" id="monthTimeline" aria-label="Reisemonate"></nav>
         <div class="topline"><div class="routeheadline"><span class="k" id="routek"></span><div class="r" id="routeh"></div><div class="m" id="routem"></div></div></div>
-        <div class="mapbox"><svg viewBox="0 0 1200 700" aria-hidden="true" preserveAspectRatio="none">
+        <div class="mapbox"><svg viewBox="0 0 1200 910" aria-hidden="true" preserveAspectRatio="none">
  <defs><linearGradient id="mapSea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#dce9e8"/><stop offset="1" stop-color="#c8dcd9"/></linearGradient><filter id="landShadow" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#496b66" flood-opacity=".15"/></filter></defs>
- <rect width="1200" height="700" fill="url(#mapSea)"/>
+ <rect width="1200" height="910" fill="url(#mapSea)"/>
  <g class="water"><path d="M-20 600q250 -18 430 12t460 1t400 -10"/><path d="M-20 630q250 -18 430 12t460 1t400 -10"/><path d="M-20 660q250 -18 430 12t460 1t400 -10"/></g>
  <path class="land-real" fill-rule="evenodd" d="M53.0 621.8L75.8 610.8L92.5 600.8L107.7 575.8L114.8 561.0L131.5 561.1L145.1 571.3L166.6 569.7L190.1 575.0L199.9 575.2L221.7 562.1L246.2 557.9L260.5 547.9L282.3 540.6L320.6 536.3L358.1 534.3L369.5 537.9L390.8 528.4L415.0 528.2L424.2 533.8L439.7 532.3L464.4 522.6L480.2 525.5L479.6 537.7L498.8 528.8L500.4 533.4L489.1 545.3L488.9 556.4L496.7 562.4L493.8 583.3L478.9 595.5L483.2 608.6L494.9 609.0L500.6 620.5L509.2 624.3L535.8 632.6L545.3 630.5L564.2 634.5L594.2 645.3L604.8 666.8L625.2 671.5L657.1 681.6L681.2 693.6L692.2 687.3L703.1 676.2L697.8 657.7L704.9 646.0L721.2 634.7L736.8 631.4L767.5 636.3L775.2 647.1L783.6 647.2L790.8 651.3L813.3 654.2L818.8 662.1L849.0 661.7L903.7 679.0L921.1 671.4L930.5 664.4L950.4 662.4L966.5 665.5L972.7 677.5L977.9 669.6L996.1 675.3L1013.7 676.6L1024.9 670.6L1031.5 662.6L1029.9 661.2L1035.9 650.0L1040.5 631.8L1044.4 625.4L1052.4 605.7L1064.1 587.9L1062.0 569.4L1067.5 559.5L1059.2 548.5L1067.8 539.5L1054.0 541.5L1035.0 536.0L1019.5 549.9L985.1 552.6L966.8 539.6L942.4 538.8L937.2 548.8L921.5 551.7L899.6 538.8L874.9 539.3L861.5 515.3L844.9 501.9L856.0 483.1L841.6 471.6L866.7 448.5L901.6 447.5L911.1 429.2L954.2 432.4L981.5 416.7L1007.8 409.9L1045.3 409.4L1084.8 426.4L1117.3 435.7L1143.7 432.0L1163.2 434.2L1189.9 421.6L1193.3 411.2L1187.6 394.8L1174.5 385.9L1162.0 383.1L1153.7 375.7L1124.8 355.3L1099.0 346.2L1079.4 332.0L1095.9 328.2L1114.7 308.0L1102.0 298.4L1135.4 288.6L1134.8 283.3L1096.4 289.1L1081.4 296.9L1060.2 298.2L1040.7 307.2L1042.0 322.2L1053.1 328.0L1076.2 326.6L1071.7 335.2L1046.9 339.4L1016.2 353.3L1003.6 348.4L1008.6 337.1L983.9 330.0L987.9 325.4L1009.5 317.4L1003.0 311.8L967.8 305.7L966.2 296.7L945.3 299.7L936.9 313.0L919.3 330.9L919.8 337.1L908.9 342.3L902.0 340.0L895.7 369.1L883.9 379.1L875.6 396.4L882.9 410.2L885.6 419.4L905.4 427.2L901.3 433.2L874.4 434.5L845.8 455.0L838.7 443.7L839.0 438.7L825.2 438.0L813.4 435.8L786.0 442.0L801.7 455.6L790.2 459.5L777.6 459.6L765.6 447.1L761.4 452.4L766.4 466.8L777.7 478.2L769.2 483.5L781.8 494.6L793.0 501.6L793.4 515.2L772.4 508.8L779.1 521.1L764.7 523.7L773.3 545.0L758.3 545.3L739.7 534.8L731.2 515.5L727.2 499.4L706.8 474.5L705.3 467.7L701.4 466.0L701.0 460.7L688.4 452.6L686.5 441.1L688.4 424.6L691.5 417.1L687.7 413.3L682.9 411.4L676.6 403.5L645.5 389.8L632.4 381.1L611.7 374.0L592.6 356.2L597.2 354.4L586.9 344.2L586.5 336.1L571.9 332.3L565.0 342.7L558.3 334.6L558.8 326.2L564.6 323.7L546.6 320.1L528.2 328.7L529.4 340.7L526.7 347.6L534.1 359.9L555.3 372.0L566.7 392.0L591.9 411.4L609.6 411.3L615.2 416.6L608.8 421.4L645.7 437.4L665.1 450.0L667.5 454.5L663.2 463.2L650.7 451.9L631.0 447.9L621.5 463.6L637.8 472.5L635.2 485.1L625.7 486.5L613.6 507.2L604.2 509.1L604.3 501.7L608.9 488.8L613.8 483.6L598.0 457.5L588.6 454.4L582.0 444.0L567.4 439.6L557.6 429.9L540.9 428.4L523.2 417.5L502.5 401.8L487.1 387.9L480.0 364.0L468.7 361.2L450.3 353.2L439.9 356.5L426.8 367.7L417.4 369.5L396.9 383.1L352.2 376.6L319.3 384.4L316.7 398.9L317.9 412.9L296.4 429.0L267.4 434.1L265.4 442.2L251.5 455.6L242.7 475.3L251.6 489.1L238.5 499.8L233.6 515.5L216.5 520.3L200.5 538.9L150.1 538.8L136.0 547.3L127.3 556.5L116.2 554.5L107.8 546.3L101.4 532.4L80.3 528.7L71.2 534.9L59.3 531.5L47.6 534.2L51.0 515.3L48.9 500.5L38.8 498.2L33.4 489.1L35.2 473.3L44.2 464.5L45.8 454.8L50.5 440.3L50.0 430.0L45.5 421.4L44.5 413.2L45.6 396.0L36.4 385.6L68.4 368.1L96.1 372.5L126.5 372.3L150.6 376.5L169.4 375.2L206.0 376.0L217.7 361.5L222.0 313.4L198.7 288.1L182.0 275.9L147.4 266.6L145.1 249.0L174.4 243.8L212.5 250.0L205.3 222.6L226.7 233.0L279.4 214.2L286.2 194.4L324.1 184.8L335.8 178.1L355.6 142.6L386.6 132.5L405.4 133.2L409.8 128.1L428.7 126.8L432.9 132.1L448.3 120.2L443.1 111.1L442.1 97.5L432.9 84.1L432.2 59.4L436.0 52.9L442.5 45.6L462.4 44.1L470.4 37.5L488.6 30.7L487.8 43.1L481.1 50.9L483.8 57.7L496.1 61.3L490.6 70.4L483.8 67.8L467.5 85.2L473.7 97.0L474.1 106.3L497.0 111.9L496.7 120.5L519.8 115.9L532.5 109.3L558.1 118.9L568.7 126.6L584.2 119.5L648.1 100.1L670.7 104.2L672.4 110.1L694.2 110.4L699.4 99.8L730.6 92.0L725.8 71.7L726.6 53.5L737.7 38.3L759.0 30.1L777.0 48.1L795.2 47.7L802.2 14.9L793.8 17.9L779.5 9.3L778.1 0.0L1200.0 0.0L1200.0 700.0L32.2 700.0L26.8 671.6L35.4 650.8L38.5 638.1L53.0 621.8ZM439.0 449.5L433.8 435.7L446.3 436.9L457.6 429.4L471.2 446.6L468.0 478.5L457.7 477.0L448.5 485.0L439.9 478.6L439.0 449.5ZM461.7 386.0L465.5 406.7L458.0 425.3L447.8 420.4L442.5 404.2L447.1 395.2L461.7 386.0ZM29.7 123.6L77.6 93.4L96.6 92.4L120.9 107.3L108.7 123.9L112.5 141.1L95.3 162.7L55.2 176.9L23.2 173.3L41.5 148.1L29.7 123.6ZM142.2 84.3L134.8 77.6L122.6 89.0L121.2 65.8L109.8 53.5L118.0 28.5L135.6 8.9L153.7 10.8L181.0 8.8L156.8 34.9L179.9 31.6L204.7 31.7L198.8 51.4L178.4 73.0L201.8 74.6L223.8 105.6L239.3 109.5L253.2 137.0L259.7 146.5L287.1 151.1L284.4 166.6L272.8 173.6L281.9 186.1L261.5 198.8L231.2 198.5L192.7 205.2L182.1 200.4L167.2 211.7L146.2 209.0L130.3 218.2L118.3 213.4L151.5 188.0L171.7 182.8L136.2 178.8L129.8 169.2L153.5 161.7L141.1 148.7L145.4 132.9L179.0 135.1L182.4 121.1L166.9 105.8L139.4 101.6L134.0 95.1L142.2 84.3ZM522.8 101.4L499.1 87.7L495.9 77.7L529.2 69.7L536.4 81.8L522.8 101.4ZM408.7 22.2L377.3 9.9L374.2 0.0L465.4 0.0L438.8 16.6L408.7 22.2ZM495.2 0.0L501.2 0.0L654.5 0.0L653.6 1.1L630.1 6.8L621.5 47.3L608.6 69.9L581.1 67.6L568.3 86.7L542.1 87.8L534.9 65.0L516.0 37.6L498.7 3.5L495.2 0.0ZM815.7 569.1L832.5 570.8L832.0 575.0L844.3 572.1L841.5 579.2L808.9 581.2L809.1 577.3L781.5 572.6L785.7 562.3L798.0 570.4L815.7 569.1ZM530.5 516.2L533.7 503.8L560.2 506.1L600.5 501.3L592.3 520.3L595.7 527.8L590.9 540.2L573.6 531.1L562.1 528.5L530.5 516.2ZM979.4 576.8L991.8 575.8L995.0 570.0L1011.3 570.3L1031.9 563.1L1016.6 573.4L1019.0 579.8L995.8 589.6L984.7 586.5L979.4 576.8Z"/>
- <g class="ghosts" id="ghosts"></g>
+ <path d="M0 699H1200V910H0Z" fill="#f7f5ef"/><path d="M977 695L978 711 990 735 1005 749 1014 770 1026 793 1037 816 1059 838 1065 850 1085 875 1095 910H1175L1154 884 1144 861 1124 839 1110 810 1090 788 1072 769 1051 747 1039 734 1038 711 1043 688 1029 686 1026 714 1021 739 1008 749 998 726 990 703 985 694Z" fill="url(#mapSea)" stroke="#b5c7c0" stroke-width="1.2"/><g class="ghosts" id="ghosts"></g>
  <g id="activeRoutes" aria-hidden="true"></g>
- </svg><button class="pin" data-pin="ali" style="left:19.85%;top:71.20%" type="button" aria-label="Ort ali auswählen"><span class="dot"></span></button><button class="pin" data-pin="bre" style="left:37.36%;top:20.41%" type="button" aria-label="Ort bre auswählen"><span class="dot"></span></button><button class="pin" data-pin="kre" style="left:68.19%;top:81.59%" type="button" aria-label="Ort kre auswählen"><span class="dot"></span></button><button class="pin" data-pin="ant" style="left:78.68%;top:76.24%" type="button" aria-label="Ort ant auswählen"><span class="dot"></span></button><div class="label ali" id="lali" style="left:7.0%;top:78.7%"></div><div class="label bre" id="lbre" style="left:39.7%;top:7.9%"></div><div class="label kre" id="lkre" style="left:61.0%;top:88.0%"></div><div class="label ant" id="lant" style="left:81.9%;top:66.0%"></div></div>
+ </svg><button class="pin" data-pin="ali" style="left:19.85%;top:54.77%" type="button" aria-label="Ort ali auswählen"><span class="dot"></span></button><button class="pin" data-pin="bre" style="left:37.36%;top:15.70%" type="button" aria-label="Ort bre auswählen"><span class="dot"></span></button><button class="pin" data-pin="kre" style="left:68.19%;top:62.76%" type="button" aria-label="Ort kre auswählen"><span class="dot"></span></button><button class="pin" data-pin="ant" style="left:78.68%;top:58.65%" type="button" aria-label="Ort ant auswählen"><span class="dot"></span></button><div class="label ali" id="lali" style="left:7.0%;top:60.54%"></div><div class="label bre" id="lbre" style="left:39.7%;top:6.08%"></div><div class="label kre" id="lkre" style="left:61.0%;top:67.69%"></div><button class="pin" data-pin="egy" style="left:86.45%;top:89.9%" type="button" aria-label="Marsa Alam"><span class="dot"></span></button><div class="label egy" id="legy" style="right:15%;top:90.8%"></div><div class="label ant" id="lant" style="left:81.9%;top:50.77%"></div></div>
       </div>
       <aside class="panel rightpanel"><div class="tabs" id="tabs"></div><div class="card route-note" aria-live="polite"><p class="cd" id="cd"></p></div></aside>
     </div>
@@ -688,13 +719,13 @@ html{scroll-behavior:smooth}
     <div class="places-grid" id="placesGrid"></div>
   </section>
 
-<section class="december" aria-labelledby="decemberTitle">
+</div></details><section class="december" aria-labelledby="decemberTitle">
   <svg viewBox="0 0 1400 450" preserveAspectRatio="none" aria-hidden="true"><path d="M-90 188c230-126 351 91 565-5s365-92 516 2c155 95 311-63 501-13"/><path d="M-90 238c230-126 351 91 565-5s365-92 516 2c155 95 311-63 501-13"/><path d="M-90 290c230-126 351 91 565-5s365-92 516 2c155 95 311-63 501-13"/><path d="M-90 342c230-126 351 91 565-5s365-92 516 2c155 95 311-63 501-13"/></svg>
   <div class="december-inner">
     <div class="december-kicker" id="decemberKicker"></div>
     <h2 class="december-title" id="decemberTitle"></h2>
     <div class="december-choices" id="decemberChoices"></div>
-    <div class="december-tail" id="decemberTail"></div><div class="xmas-next" id="xmasNext"></div><div class="xmas-route-key" id="xmasRouteKey"></div>
+    <div class="december-tail" id="decemberTail"></div><div class="xmas-next" id="xmasNext"></div><div class="xmas-route-key" id="xmasRouteKey"></div><div class="year-end"><div><h3 id="yearEndTitle"></h3><p id="yearEndText"></p></div><div><h3 id="newYearTitle"></h3><p id="newYearText"></p></div></div><div class="year-end-credit"><a href="https://commons.wikimedia.org/wiki/File:Sonnenuntergang_in_Marsa_Alam_2H1A2137WI.jpg" target="_blank" rel="noopener">Marsa Alam · Kora27 / Wikimedia Commons · CC BY-SA 4.0</a></div>
   </div>
 </section>
 
@@ -765,7 +796,7 @@ COPY.en.rhelper="Tap a month to see the route.";
 COPY.es.rhelper="Toca un mes para ver la ruta.";
 
 const PHOTO_ORDER=['ali','bre','kre','ant'];
-const LEGS=[['ali','bre',1790,'flight','aug'],['bre','kre',2350,'flight','sep'],['kre','bre',2350,'flight','sep'],['bre','ant',2474,'flight','oct'],['ant','bre',2474,'flight','oct'],['ant','ali',2757,'flight','oct'],['ali','bre',1790,'flight','oct']];
+const LEGS=[['ali','bre',1790,'flight','aug'],['bre','kre',2350,'flight','sep'],['kre','bre',2350,'flight','sep'],['bre','ant',2474,'flight','oct'],['ant','bre',2474,'flight','oct'],['ant','ali',2757,'flight','oct'],['ali','bre',1790,'flight','oct'],['bre','egy',null,'planned','dec'],['egy','bre',null,'planned','dec']];
 const PATHS=[
  'M238.2 498.4Q373.5 338.5 448.3 142.9',
  'M448.3 142.9Q572 365 818.3 571.1',
@@ -773,12 +804,14 @@ const PATHS=[
  'M448.3 142.9Q729 290 944.2 533.7',
  'M944.2 533.7Q667 310 448.3 142.9',
  'M944.2 533.7Q592 590 238.2 498.4',
- 'M238.2 498.4Q373.5 338.5 448.3 142.9'
+ 'M238.2 498.4Q373.5 338.5 448.3 142.9',
+ 'M448.3 142.9Q842 350 1037.4 818.1',
+ 'M1037.4 818.1Q842 350 448.3 142.9'
 ];
-const MONTHS=['aug','sep','oct'];
-const MAPSTART={ali:'aug',bre:'sep',kre:'sep',ant:'oct'};
+const MONTHS=['aug','sep','oct','dec'];
+const MAPSTART={ali:'aug',bre:'sep',kre:'sep',ant:'oct',egy:'dec'};
 const ICONS={flight:'<svg viewBox="0 0 32 32"><path d="M30 15.2 18.5 12l-6.4-9h-3l2.8 10-7.1-1.5L2 8.2H0l1.6 7.8L0 23.8h2l2.8-3.3 7.1-1.5-2.8 10h3l6.4-9L30 16.8a.9.9 0 0 0 0-1.6Z"/></svg>',car:'<svg viewBox="0 0 32 32"><path d="M4.4 16.6 7.5 10h17l3.1 6.6 2.4 2.2v6h-4v-2H6v2H2v-6zM9 13l-1.6 4h17.2L23 13z"/></svg>'};
-let lang='de',photo='ali',activeMonth='aug',activeBranch='all';
+let lang='de',photo='ali',activeMonth='dec',activeBranch='all';
 const $=id=>document.getElementById(id);
 const num=n=>new Intl.NumberFormat(lang==='de'?'de-DE':lang==='es'?'es-ES':lang==='no'?'nb-NO':'en-US').format(n)+' km';
 const LABELS={
@@ -951,6 +984,12 @@ for(const k of Object.keys(XMAS)){const x=XMAS[k],c=COPY[k],t=LABELS[k]; Object.
 function renderXmas(){const x=XMAS[lang];for(const [id,key] of Object.entries({xmasKicker:'kicker',xmasTitle:'hero',xmasGreeting:'greeting',xmasGiftLink:'giftLink',xmasReviewLink:'review',giftHint:'hint',giftTitle:'title',xmasRouteKey:'routeKey'}))$(id).textContent=x[key];$('xmasNext').innerHTML=x.stops.map(a=>'<article class="xmas-stop"><small>'+a[0]+'</small><strong>'+a[1]+'</strong><span>'+a[2]+'</span></article>').join('');$('giftStory').innerHTML=x.story.map(p=>'<p>'+p+'</p>').join('')+'<p class="gift-sign">'+x.sign+'</p>';}
 $('xmasGiftLink').addEventListener('click',()=>{$('xmasGift').open=true;});
 
+
+const V4={"de":{"reviewHeading":"Unsere Reise von August bis Dezember","reviewCaption":"Wer noch nicht dabei war oder noch einmal schauen möchte, kann hier unseren Reisebericht öffnen.","humor":"Wir mussten unsere Karte vergrößern – sie wurde unseren Reiseansprüchen einfach nicht mehr gerecht.","month":"Dezember","dec":"Bremen → Marsa Alam → Bremen","decDesc":"Vom 20. Dezember bis zum 7. Januar 2027 verbringen wir Weihnachten und den Jahreswechsel in Marsa Alam. Anschließend geht es zurück nach Bremen.","foot":"August – Dezember 2026","author":"Eine Weihnachtsgeschichte von ChatGPT – für Sabine & Bruno","endTitle":"Jahresausklang am Roten Meer","endText":"Das Jahr lassen wir in Marsa Alam ausklingen – mit Meer, Sonne und hoffentlich vielen schönen Momenten.","newTitle":"Silvester unter Palmen","newText":"Auch den Jahreswechsel verbringen wir in Ägypten. Wir stoßen auf 2027 an und wünschen euch ein gesundes, glückliches neues Jahr!","reviewLink":"Reisebericht öffnen ↓","decKicker":"Jahresausklang · Dezember 2026 / Januar 2027"},"en":{"reviewHeading":"Our travels from August to December","reviewCaption":"If you missed our earlier story or would like another look, open the travel diary here.","humor":"We had to make our map bigger – it simply could not keep up with our travel ambitions.","month":"December","dec":"Bremen → Marsa Alam → Bremen","decDesc":"From 20 December to 7 January 2027 we will spend Christmas and New Year in Marsa Alam, then return to Bremen.","foot":"August – December 2026","author":"A Christmas story by ChatGPT – for Sabine & Bruno","endTitle":"The year ends by the Red Sea","endText":"We will round off the year in Marsa Alam, with sunshine, the sea and hopefully many lovely moments.","newTitle":"New Year's Eve under palm trees","newText":"We will also welcome the new year in Egypt. Here's to 2027, and wishing you a happy, healthy new year!","reviewLink":"Open the travel diary ↓","decKicker":"Year-end · December 2026 / January 2027"},"es":{"reviewHeading":"Nuestro viaje de agosto a diciembre","reviewCaption":"Si no visteis nuestro relato anterior o queréis volver a verlo, podéis abrirlo aquí.","humor":"Hemos tenido que ampliar el mapa: ya no estaba a la altura de nuestras ambiciones viajeras.","month":"Diciembre","dec":"Bremen → Marsa Alam → Bremen","decDesc":"Del 20 de diciembre al 7 de enero de 2027 pasaremos la Navidad y el Año Nuevo en Marsa Alam. Después regresaremos a Bremen.","foot":"Agosto – diciembre 2026","author":"Un cuento de Navidad de ChatGPT – para Sabine y Bruno","endTitle":"Fin de año junto al mar Rojo","endText":"Despediremos el año en Marsa Alam, con sol, mar y, esperamos, muchos momentos bonitos.","newTitle":"Nochevieja bajo las palmeras","newText":"También recibiremos el año nuevo en Egipto. Brindamos por 2027 y os deseamos un año feliz y lleno de salud.","reviewLink":"Abrir el diario de viaje ↓","decKicker":"Fin de año · diciembre 2026 / enero 2027"},"no":{"reviewHeading":"Reisen vår fra august til desember","reviewCaption":"Hvis dere gikk glipp av den tidligere historien eller vil se den igjen, kan dere åpne reisedagboken her.","humor":"Vi måtte gjøre kartet større – det klarte rett og slett ikke å holde tritt med reiseambisjonene våre.","month":"Desember","dec":"Bremen → Marsa Alam → Bremen","decDesc":"Fra 20. desember til 7. januar 2027 skal vi feire jul og nyttår i Marsa Alam. Deretter reiser vi tilbake til Bremen.","foot":"August – desember 2026","author":"En julefortelling av ChatGPT – for Sabine & Bruno","endTitle":"Årsavslutning ved Rødehavet","endText":"Vi avslutter året i Marsa Alam, med sol, hav og forhåpentligvis mange fine øyeblikk.","newTitle":"Nyttårsaften under palmene","newText":"Vi feirer også overgangen til det nye året i Egypt. Vi skåler for 2027 og ønsker dere et godt og sunt nytt år!","reviewLink":"Åpne reisedagboken ↓","decKicker":"Årsavslutning · desember 2026 / januar 2027"}};
+for(const k of Object.keys(V4)){const v=V4[k];COPY[k].months.dec=v.month;COPY[k].footright=v.foot;LABELS[k].dec=v.dec;LABELS[k].decDesc=v.decDesc;DECEMBER[k].kicker=v.decKicker;XMAS[k].review=v.reviewLink;}
+function renderV4(){const v=V4[lang];for(const [id,key] of Object.entries({reviewHeading:'reviewHeading',reviewCaption:'reviewCaption',mapHumor:'humor',yearEndTitle:'endTitle',yearEndText:'endText',newYearTitle:'newTitle',newYearText:'newText'}))$(id).textContent=v[key];const p=document.createElement('p');p.className='gift-author';p.textContent=v.author;$('giftStory').appendChild(p);}
+$('xmasReviewLink').addEventListener('click',()=>{$('yearReview').open=true;});
+
 function photoSet(key){
  photo=key;const c=COPY[lang].photos[key],im=$('fimg');
  const feature=$('galleryFeature');
@@ -997,7 +1036,7 @@ function renderTabs(){const t=LABELS[lang],c=COPY[lang],box=$('tabs');box.innerH
   for(const month of MONTHS){
     const group=document.createElement('div');group.className='route-cluster'+(activeMonth===month?' active':'');group.dataset.group=month;
     const head=document.createElement('button');head.type='button';head.className='route-main';head.setAttribute('aria-pressed',activeMonth===month?'true':'false');
-    const name=month==='aug'?t.aug:month==='sep'?t.sep:t.oct;
+    const name=month==='aug'?t.aug:month==='sep'?t.sep:month==='dec'?t.dec:t.oct;
     head.innerHTML=`<span class="route-capsule"><span class="route-mini">${c.months[month]}</span><span class="route-name">${name}</span></span><span class="route-mark" aria-hidden="true">●</span>`;
     head.addEventListener('click',()=>selectMonth(month));group.appendChild(head);
     if(month==='oct'){
@@ -1021,7 +1060,7 @@ function renderRoutes(){
  const g=$('activeRoutes');g.replaceChildren();
  // One physical line per connection. September's return, and Sabine's
  // October return, run on the very same lines – never draw them twice.
- const activeIndices=activeMonth==='aug'?[0]:activeMonth==='sep'?[1]:[3,5,6];
+ const activeIndices=activeMonth==='aug'?[0]:activeMonth==='sep'?[1]:activeMonth==='dec'?[7]:[3,5,6];
  const emphasized=new Set(activeMonth!=='oct' ? activeIndices :
    activeBranch==='sabine' ? [3] : activeBranch==='bruno' ? [5,6] : [3,5,6]);
  for(const i of activeIndices){
@@ -1049,12 +1088,13 @@ function updateControls(){const c=COPY[lang],t=LABELS[lang];
  const month=c.months[activeMonth];let title,desc,kicker,details,travelInfo;
  if(activeMonth==='aug'){title=t.augTitle;desc=t.augDesc;kicker=c.moment[0];travelInfo=`${c.mode.flight} · ${num(1790)}`;details=[month,c.mode.flight,num(1790)];}
  else if(activeMonth==='sep'){title=t.sepTitle;desc=t.sepDesc;kicker=c.moment[1];travelInfo=`${t.flights} · 2 × ${num(2350)}`;details=[month,t.flights,`2 × ${num(2350)}`];}
+ else if(activeMonth==='dec'){title=t.dec;desc=t.decDesc;kicker=month;travelInfo='20.12.2026 – 07.01.2027';details=[month,travelInfo];}
  else{title=t.octTitle;desc=activeBranch==='sabine'?t.octSabine:activeBranch==='bruno'?t.octBruno:t.octDesc;kicker=t.before;travelInfo=activeBranch==='sabine'?t.sabine:activeBranch==='bruno'?t.bruno:t.all;details=activeBranch==='sabine'?[month,c.mode.flight,t.sabine]:activeBranch==='bruno'?[month,c.mode.flight,t.bruno]:[month,c.mode.flight,t.all];}
  $('routek').textContent=t.monthIntro;$('routeh').textContent=title;$('routem').textContent=travelInfo;
  $('cd').textContent=desc;
  renderTabs();updateMonthTimeline();renderRoutes();
 }
-function labels(){const c=COPY[lang].names;$('lali').textContent=c.ali;$('lbre').textContent=c.bre;$('lkre').textContent=c.kre;$('lant').textContent=lang==='de'?'Nähe Alanya':lang==='en'?'Near Alanya':lang==='no'?'Nær Alanya':'Cerca de Alanya';}
+function labels(){const c=COPY[lang].names;$('legy').textContent='Marsa Alam';$('lali').textContent=c.ali;$('lbre').textContent=c.bre;$('lkre').textContent=c.kre;$('lant').textContent=lang==='de'?'Nähe Alanya':lang==='en'?'Near Alanya':lang==='no'?'Nær Alanya':'Cerca de Alanya';}
 const PLACE_ICONS=[
  '<svg viewBox="0 0 72 56" aria-hidden="true"><path d="M5 43 25 15 38 34 47 23 67 43M1 49h70M19 23l7-8 10 15"/></svg>',
  '<svg viewBox="0 0 72 56" aria-hidden="true"><path d="M8 25h56M17 25V11h38v14M20 11V7h32v4M9 38q9-9 18 0t18 0t18 0M9 47q9-9 18 0t18 0t18 0"/></svg>',
@@ -1076,7 +1116,7 @@ function render(){const c=COPY[lang],d=DECEMBER[lang];document.documentElement.l
  $('photoPrev').setAttribute('aria-label',lang==='de'?'Vorheriges Foto':lang==='en'?'Previous photo':lang==='no'?'Forrige bilde':'Foto anterior');
  $('photoNext').setAttribute('aria-label',lang==='de'?'Nächstes Foto':lang==='en'?'Next photo':lang==='no'?'Neste bilde':'Foto siguiente');$('decemberKicker').textContent=d.kicker;$('decemberTitle').textContent=d.title;$('decemberChoices').textContent=d.choices;$('decemberTail').textContent=d.tail;
  $('eyebrow').innerHTML=c.eyebrow;$('brandtext').textContent=c.brand;$('title').innerHTML=c.title;$('intro').textContent=c.intro;$('flair').innerHTML=c.flair;$('rtitle').innerHTML=c.rtitle;$('rhelper').textContent=c.rhelper;$('footright').textContent=c.footright;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
- renderPicks();photoSet(photo);renderMonthTimeline();labels();updateControls();renderPlaces();renderXmas();}
+ renderPicks();photoSet(photo);renderMonthTimeline();labels();updateControls();renderPlaces();renderXmas();renderV4();}
 function galleryMove(step){const index=PHOTO_ORDER.indexOf(photo);photoSet(PHOTO_ORDER[(index+step+PHOTO_ORDER.length)%PHOTO_ORDER.length]);}
 $('photoPrev').addEventListener('click',()=>galleryMove(-1));
 $('photoNext').addEventListener('click',()=>galleryMove(1));
