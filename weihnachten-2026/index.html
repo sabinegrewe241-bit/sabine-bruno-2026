@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta name="robots" content="noindex"/>
-<meta name="version" content="V63"/>
+<meta name="version" content="V64"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="de_DE"/>
 <meta property="og:title" content="Unterwasserpost von Sabine &amp; Bruno"/>
@@ -1348,6 +1348,9 @@ input, textarea, [contenteditable="true"] { -webkit-user-select: text !important
  color:inherit;letter-spacing:normal;margin-bottom:.3em;
 }
 </style>
+<style id="v64-places-stable">
+#placesDropdown > .review-body{overflow-anchor:none;}
+</style>
 </head>
 <body>
 
@@ -2099,6 +2102,24 @@ window.addEventListener('resize',()=>{if(skyInView&&quiet.matches)paint(0,true);
  }
  render=function(){previous();styleQuestion();};
  styleQuestion();
+})();
+</script>
+<script id="v64-places-click">
+(()=>{
+ const places=document.getElementById('placesDropdown');
+ const title=places.querySelector('summary');
+ const scroller=document.scrollingElement;
+ title.addEventListener('click',event=>{
+  if(event.defaultPrevented)return;
+  event.preventDefault();
+  const top=title.getBoundingClientRect().top;
+  const saved=scroller.style.overflowAnchor;
+  scroller.style.overflowAnchor='none';
+  places.open=!places.open;
+  const delta=title.getBoundingClientRect().top-top;
+  if(Math.abs(delta)>0.5)scroller.scrollBy({top:delta,behavior:'instant'});
+  requestAnimationFrame(()=>{scroller.style.overflowAnchor=saved;});
+ });
 })();
 </script>
 </body>
