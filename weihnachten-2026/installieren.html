@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f4efe7">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="app-icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="app-icon-192.png">
+<title>Unterwasserpost – Auf dem Startbildschirm</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light}body{min-height:100vh;min-height:100dvh;margin:0;padding:28px 24px;display:grid;place-items:center;color:#183a40;background:#f4efe7;font-family:system-ui,Arial,sans-serif}
+main{width:min(100%,400px);text-align:center}.icon{width:104px;height:104px;border-radius:26px;box-shadow:0 8px 25px #123b4220}h1{font-family:Georgia,serif;font-size:clamp(28px,7vw,40px);font-weight:400;line-height:1.1;margin:24px 0 8px}p{line-height:1.5}.subtitle{margin:0 0 30px;color:#476168}
+button{width:100%;min-height:58px;border:0;border-radius:13px;background:#174e58;color:#fff;font:600 17px system-ui,Arial,sans-serif;padding:15px 13px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #b58d42;outline-offset:4px}
+#status{font-size:14px;color:#476168;min-height:48px;margin:13px 0 19px}#open{color:#174e58;text-underline-offset:3px;font-size:15px}
+</style>
+<script>
+let installPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;const s=document.getElementById('status');if(s)s.textContent='Jetzt auf den Button tippen und die Installation bestätigen.';});
+window.addEventListener('appinstalled',()=>{installPrompt=null;const b=document.getElementById('install');b.textContent='Auf dem Startbildschirm gespeichert';b.disabled=true;document.getElementById('status').textContent='Du kannst die Unterwasserpost jetzt direkt über das neue Symbol öffnen.';});
+</script>
+</head>
+<body>
+<main>
+<img class="icon" src="app-icon-192.png" width="104" height="104" alt="">
+<h1>Unterwasserpost</h1>
+<p class="subtitle">Sabine &amp; Bruno · 2026</p>
+<button id="install" type="button">Auf Startbildschirm legen</button>
+<p id="status" role="status" aria-live="polite">Einmal antippen. Der Browser benötigt eventuell bis zu 30 Sekunden, um die Installation bereitzustellen.</p>
+<a id="open" href="./">Weihnachtsgeschichte ansehen</a>
+</main>
+<script>
+const button=document.getElementById('install'),status=document.getElementById('status');
+function installed(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}
+if(installed()){button.textContent='Weihnachtsgeschichte öffnen';status.textContent='Die Unterwasserpost ist bereits als Web-App geöffnet.';}
+button.addEventListener('click',async()=>{
+ if(installed()){location.href='./';return;}
+ if(!installPrompt){status.textContent='Bitte kurz warten und erneut tippen. Falls du in WhatsApp oder ChatGPT bist, öffne diese Seite zuerst in Chrome.';return;}
+ const p=installPrompt;installPrompt=null;
+ try{await p.prompt();const choice=await p.userChoice;if(choice.outcome==='accepted'){status.textContent='Android legt das Symbol auf deinem Startbildschirm ab.';}else{status.textContent='Installation nicht bestätigt. Du kannst die Seite neu laden und es erneut versuchen.';}}
+ catch(e){status.textContent='Die Installation ist in dieser Browseransicht nicht verfügbar. Öffne die Seite direkt in deinem Browser.';}
+});
+</script>
+</body>
+</html>

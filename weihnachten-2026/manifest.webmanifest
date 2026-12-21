@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Unterwasserpost · Sabine & Bruno",
+  "short_name": "Unterwasserpost",
+  "description": "Unsere Weihnachtsgeschichte 2026",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe7",
+  "theme_color": "#f4efe7",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
