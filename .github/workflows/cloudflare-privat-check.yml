@@ -1,0 +1,29 @@
+name: Cloudflare Privat - Build pruefen
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'weihnachten-2026/**'
+      - 'cloudflare/**'
+      - '.github/workflows/cloudflare-privat-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cloudflare-Ausgabe bauen (ohne Deployment)
+        env:
+          PUBLIC_SITE_ORIGIN: https://privat-build-test.pages.dev
+        run: python3 cloudflare/build.py
+      - name: Dateien und Links pruefen
+        run: |
+          test -s cloudflare-dist/weihnachten-2026/index.html
+          test -s cloudflare-dist/weihnachten-2026/unterwasserpost-film.mp4
+          test -s cloudflare-dist/weihnachten-2026/manifest.webmanifest
+          cmp weihnachten-2026/unterwasserpost-film.mp4 cloudflare-dist/weihnachten-2026/unterwasserpost-film.mp4
+          grep -q 'https://privat-build-test.pages.dev/weihnachten-2026/geschenk-fein.jpg' cloudflare-dist/weihnachten-2026/christmasletter.html
+          if grep -RIl --include='*.html' 'sabinegrewe241-bit.github.io' cloudflare-dist; then exit 1; fi
