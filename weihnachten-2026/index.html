@@ -2138,8 +2138,10 @@ window.addEventListener('resize',()=>{if(skyInView&&quiet.matches)paint(0,true);
  });
 })();
 </script>
-<script id="finale-runter">(()=>{const f=document.getElementById('v14Final');if(!f||!('IntersectionObserver' in window))return;let done=false;
-new IntersectionObserver(es=>{if(done)return;if(es.some(e=>e.isIntersecting&&e.intersectionRatio>=.6)){done=true;
-setTimeout(()=>{const y=f.getBoundingClientRect().bottom+scrollY-innerHeight;if(y>scrollY+4)scrollTo({top:y,behavior:'smooth'});},350);}},{threshold:[.6]}).observe(f);})();</script>
+<script id="finale-runter">(()=>{const f=document.getElementById('v14Final');if(!f)return;let t=0,n=0;
+function pruefen(){clearTimeout(t);if(f.classList.contains('in-view')||n>=8)return;
+t=setTimeout(()=>{if(f.classList.contains('in-view'))return;const r=f.getBoundingClientRect(),sicht=Math.min(r.bottom,innerHeight)-Math.max(r.top,0);
+if(sicht<f.offsetHeight*.5||sicht<innerHeight*.45)return;const y=r.bottom+scrollY-innerHeight+2;if(y>scrollY+3){n++;scrollTo({top:y,behavior:'smooth'});}},650);}
+addEventListener('scroll',pruefen,{passive:true});addEventListener('touchend',pruefen,{passive:true});addEventListener('resize',pruefen);})();</script>
 </body>
 </html>
