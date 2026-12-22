@@ -1986,15 +1986,14 @@ function applyFinale(active){
 function armFinale(){
  clearTimeout(finaleTimer);
  if(!atBottom||document.hidden){applyFinale(false);return;}
- if(!skyInView)finaleTimer=setTimeout(()=>{
-  const r=$('revealFinale').getBoundingClientRect();
-  if(atBottom&&!document.hidden&&r.bottom<=innerHeight&&r.top>=0)applyFinale(true);
- },420);
+ if(!skyInView)finaleTimer=setTimeout(()=>{if(atBottom&&!document.hidden)applyFinale(true);},350);
 }
-new IntersectionObserver(es=>{
- atBottom=es.some(e=>e.isIntersecting&&e.intersectionRatio>=.99);
- armFinale();
-},{threshold:[0,1]}).observe($('revealFinale'));
+function pruefeFinale(){
+ const r=finish14.getBoundingClientRect(),v=Math.min(r.bottom,innerHeight)-Math.max(r.top,0),h=finish14.offsetHeight,ref=Math.min(h,innerHeight);
+ const neu=skyInView?v>=ref*.25:v>=ref*.6;
+ if(neu!==atBottom){atBottom=neu;armFinale();}
+}
+addEventListener('scroll',pruefeFinale,{passive:true});addEventListener('resize',pruefeFinale);pruefeFinale();
 document.addEventListener('visibilitychange',armFinale);quiet.addEventListener?.('change',syncSky);
 window.addEventListener('resize',()=>{if(skyInView&&quiet.matches)paint(0,true);});
 
@@ -2138,13 +2137,6 @@ window.addEventListener('resize',()=>{if(skyInView&&quiet.matches)paint(0,true);
  });
 })();
 </script>
-<script id="finale-runter">(()=>{const f=document.getElementById('v14Final');if(!f)return;let t=0,n=0,fertig=false,last=scrollY,runter=true;
-new MutationObserver(()=>{if(f.classList.contains('in-view'))fertig=true;}).observe(f,{attributes:true,attributeFilter:['class']});
-const ziel=()=>f.getBoundingClientRect().bottom+scrollY-innerHeight+2;
-function pruefen(){clearTimeout(t);if(fertig||!runter||n>=5)return;
-t=setTimeout(()=>{if(fertig||!runter)return;const r=f.getBoundingClientRect();
-if(r.top>innerHeight*.72||r.bottom<innerHeight*.5)return;const y=ziel();if(y<=scrollY+3)return;n++;scrollTo({top:y,behavior:'smooth'});
-setTimeout(()=>{if(!fertig&&runter&&Math.abs(ziel()-scrollY)>6)scrollTo(0,ziel());},1200);},600);}
-addEventListener('scroll',()=>{const y=scrollY;if(y<last-2)runter=false;else if(y>last+2)runter=true;last=y;pruefen();},{passive:true});})();</script>
+
 </body>
 </html>
