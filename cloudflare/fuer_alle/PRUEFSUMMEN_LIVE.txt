@@ -1,0 +1,22 @@
+Stand Cloudflare-Projekt "privat" am 21.12.2026 (abends, mit FA_Z), Abgleich mit diesem Ordner: alle Dateien byte-gleich.
+
+Paket (FA_1..FA_5, entpackt) sha256: bf1560b7718204ef57e57d603c59c370036fc771a588677cb4a54ba84b8df303
+FA_1: 4400 Zeichen, sha256 7e306442b284999f
+FA_2: 4400 Zeichen, sha256 a94a97477c922e49
+FA_3: 4400 Zeichen, sha256 0dcc6895c389b55c
+FA_4: 4400 Zeichen, sha256 1856374fd42a55a8
+FA_5: 3884 Zeichen, sha256 294ade0b5c993c53
+FA_X = entschlacken.py: 1359 Bytes, sha256 f302b03c6e9403f9
+FA_Y = vollbild.py:      482 Bytes, sha256 a69e781cd43b9867
+FA_Z = querformat.py:   2054 Bytes, sha256 306cc48152b4dc0c
+
+Bau-Befehl:
+python3 cloudflare/build.py && python3 -c "import os,base64,io,tarfile,hashlib;b=''.join(os.environ['FA_'+str(i)] for i in range(1,6));d=base64.b64decode(b);assert hashlib.sha256(d).hexdigest()=='bf1560b7718204ef57e57d603c59c370036fc771a588677cb4a54ba84b8df303';tarfile.open(fileobj=io.BytesIO(d)).extractall('/tmp/fa')" && python3 /tmp/fa/alles.py && python3 -c "import os;exec(os.environ['FA_X'])" && python3 -c "import os;exec(os.environ['FA_Y'])" && python3 -c "import os;exec(os.environ['FA_Z'])"
+
+Hinweis: Ein neu mit paket.py gepacktes Paket hat eine andere Prüfsumme als das hier (anders gepackt, gleicher Inhalt). Nach jeder Änderung die neuen Werte aus paket_ausgabe/PRUEFSUMMEN.txt und BAUBEFEHL.txt hier eintragen.
+FA_V 5b3ae8125cf714a3 (3384 Bytes) = kein_weiss.py (dunkler Hintergrund, Weiterleitungsseiten mit Stil ganz oben im Kopf, Symbole mittig; seit 22.12.2026)
+FA_W 73b4416bf250be32 (1316 Bytes) = hinweis_ton.py (nur pulsierender Lautsprecher-Knopf, kein Text, seit 22.12.2026)
+FA_S ef90218075011da3 (1190 Bytes) = sprache_link.py (Sprache per ?lang= am Link, nur Fassung für Freunde, seit 22.12.2026)
+FA_L b1ebd68b9a90c4e5 (2121 Bytes) = sprache_umschalter.py (Sprachzeile oben links: Freunde DE EN ES NO, für alle DE EN ES AR; seit 22.12.2026)
+FA_P ab570d39ba552806 (10565 Bytes) = paeckchen_start.py (Päckchen-Einstieg, LIVE seit 22.12.2026; Aufruf mit Argument cloudflare-dist, läuft ganz zuletzt im Bau)
+FA_T d22a0461c4556b71 (teaser_kurz.py, nach FA_P, nur Fassung für alle; seit 22.12.2026 auch mehrsprachige WhatsApp-Vorschau in gruss.html)
